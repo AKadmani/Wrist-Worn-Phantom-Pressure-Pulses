@@ -1,0 +1,7 @@
+{
+  "blocks": 4,
+  "trials_per_block": 20,
+  "strengths": [0, 0.5, 1.0],
+  "random_seed": 12345,
+  "training_trials": 4
+}
